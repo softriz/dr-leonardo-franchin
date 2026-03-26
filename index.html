@@ -1,0 +1,361 @@
+<!-- ========================= index.html ========================= -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Leonardo Franchin | Médico em São José - SC</title>
+
+    <!-- SEO -->
+    <meta name="description"
+        content="Dr. Leonardo Franchin - Médico em São José SC. Atendimento clínico, check-up e acompanhamento médico em Campinas. Particular e convênio Amor e Saúde.">
+    <meta name="keywords"
+        content="clínico geral São José SC, médico Campinas São José, consulta médica São José, AmorSaúde São José, Amor e Saúde São José, Dr Leonardo Franchin" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Clínico Geral em São José SC | Dr. Leonardo Franchin" />
+    <meta property="og:description" content="Atendimento médico humanizado em São José SC. Convênio AmorSaúde." />
+    <meta property="og:type" content="website" />
+
+    <link rel="stylesheet" href="index.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@500;700&display=swap"
+        rel="stylesheet">
+    <!-- <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500&display=swap"
+        rel="stylesheet"> -->
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png" />
+
+    <!-- Schema Médico -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Physician",
+        "name": "Dr. Leonardo Franchin",
+        "medicalSpecialty": "Clínico Geral",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Av. Josué di Bernardi, 90 - Loja térreo - Campinas",
+            "addressLocality": "São José",
+            "addressRegion": "SC",
+            "postalCode": "88101-200",
+            "addressCountry": "BR"
+            },
+        "areaServed": "São José SC",
+        "telephone": "+5514996306931"
+    }        
+    </script>
+</head>
+
+<body>
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <h1>Dr. Leonardo Franchin</h1>
+                <p class="subtitle">
+                    Médico em São José / SC
+                </p>
+                <p>
+                    Atendimento médico humanizado com foco em prevenção, diagnóstico e acompanhamento da saúde.
+                </p>
+                <div class="hero-buttons">
+                    <!-- <a href="https://wa.me/5514996306931" class="btn-primary" target="_blank"> -->
+                    <a href="tel:554830582667" class="btn-primary" target="_blank" title="Ligar Agora!">
+                        Agendar Consulta
+                    </a>
+                    <a href="#localizacao" class="btn-secondary">
+                        Ver localização
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="leo_franchin.png" alt="Dr Leonardo Franchin">
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE O MÉDICO -->
+    <section class="sobre container">
+        <h2>Sobre o Médico</h2>
+        <p>
+            Dr. Leonardo Franchin é médico atuante em São José - SC, com foco em atendimento clínico geral, prevenção de
+            doenças e acompanhamento da saúde. Seu atendimento prioriza escuta ativa, cuidado humanizado e orientação
+            médica personalizada.
+        </p>
+        <p>
+            CRM: 281362
+        </p>
+    </section>
+
+    <!-- ATENDIMENTOS -->
+    <section class="atendimentos container">
+        <h2>Atendimentos</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>
+                    <svg width="16" height="16" viewBox="-11.5 0 153 153" fill="#000000"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                        <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                        <g id="SVGRepo_iconCarrier">
+                            <g clip-path="url(#clip0)">
+                                <path
+                                    d="M128.899 134.928C128.318 136.236 127.745 137.549 127.153 138.852C126.466 140.528 125.337 141.986 123.885 143.069C122.433 144.152 120.714 144.819 118.912 144.999C114.543 145.611 110.091 144.948 106.09 143.09C101.412 140.891 99.447 137.421 99.783 132.273C99.9675 129.179 101.094 126.215 103.01 123.778C104.926 121.341 107.54 119.548 110.504 118.639C111.14 118.442 111.748 118.166 112.605 117.836C112.461 110.461 113.502 103.037 111.929 95.7205C111.39 93.5723 110.386 91.5692 108.988 89.8522C107.485 87.9298 105.247 87.6863 103.262 89.1302C101.546 90.372 100.058 91.9019 98.8642 93.6524C95.3088 98.9687 93.4435 104.954 92.5876 111.254C91.6517 118.146 90.9369 125.068 89.875 131.939C87.3769 148.107 70.4749 156.607 55.8576 149.098C48.7364 145.44 45.5248 139.167 45.3844 131.517C45.257 124.582 45.8262 117.625 46.2968 110.692C46.6375 105.657 47.3304 100.65 47.8338 95.6234C47.8817 94.8325 47.8861 94.0396 47.847 93.2487C41.7095 91.0421 35.6857 89.2379 29.9598 86.751C14.1952 79.8969 5.3372 67.4743 2.12442 50.8431C0.504256 42.7541 0.996957 34.384 3.55471 26.5409C7.14817 15.5899 14.7333 8.38268 25.6148 4.64615C26.5752 4.33896 27.5651 4.13244 28.5683 4.02987C30.1382 3.83691 31.4733 3.62687 32.5602 2.06807C33.8985 0.14828 35.8171 0.439721 37.2433 2.3746C37.8702 3.37457 38.2183 4.52381 38.2522 5.70356C38.286 6.88332 38.0042 8.0507 37.4356 9.0849C35.9109 11.4051 34.1153 11.3657 31.3068 8.95369C22.0524 10.183 10.4528 20.1252 8.35708 33.0688C7.0969 40.8569 7.05177 48.6438 9.73158 56.0256C13.6191 66.7353 20.3818 75.2316 31.2469 79.7315C35.4881 81.4885 39.9393 82.7349 44.1983 84.4512C51.3288 87.3253 58.2833 85.882 64.1884 82.1304C76.0479 74.5969 86.2736 65.0693 92.734 52.3186C97.9847 41.9544 98.0726 31.3663 92.178 21.0644C88.1304 13.9891 81.7423 10.16 74.0408 8.19366C72.7281 7.85827 71.7187 8.03213 70.8248 9.24373C69.8271 10.5892 68.3878 11.2731 66.676 10.5689C65.0699 9.90729 64.3559 8.53961 64.0874 6.89943C63.4311 2.88067 64.3308 1.13015 67.608 0.598519C68.5873 0.439029 69.7083 0.899761 70.7138 1.22136C71.8296 1.57776 72.8633 2.3699 73.9896 2.50905C84.8691 3.85716 93.1698 9.22667 98.6948 18.6162C105.833 30.7486 105.291 43.2336 99.6347 55.7243C96.1509 63.4173 90.7695 69.761 84.6367 75.439C80.0312 79.7052 75.2189 83.7535 70.3758 87.7499C67.058 90.5046 62.8905 92.0293 58.5781 92.0647C57.4783 92.1389 56.383 92.2688 55.2965 92.4546C55.1306 92.7998 55.0067 93.1634 54.9276 93.5388C54.4629 102.058 53.9017 110.575 53.6149 119.101C53.4659 123.247 53.6088 127.4 54.0427 131.527C54.9924 140.34 60.9566 144.781 69.7241 143.515C77.2378 142.43 80.979 139.1 82.3258 131.592C83.2735 126.301 83.7139 120.917 84.3237 115.57C85.3882 106.25 87.1649 97.1671 92.4222 89.1197C94.9642 85.2276 98.1501 82.2282 102.71 80.9372C106.692 79.8083 110.249 80.775 113.466 83.2494C118.605 87.2026 120.28 92.8083 120.83 98.9005C121.511 105.548 121.069 112.264 119.522 118.765C119.984 119.074 120.469 119.35 120.972 119.59C124.915 121.134 127.505 123.837 128.38 128.064C128.44 128.358 128.726 128.605 128.905 128.873L128.899 134.928ZM116.333 138.562C119.738 138.182 121.118 137.13 121.948 133.986C122.731 131.024 121.575 127.488 119.303 125.889C116.314 123.789 113.254 123.461 110.915 125.229C109.609 126.201 108.585 127.505 107.949 129.004C107.313 130.504 107.088 132.145 107.296 133.761C107.418 134.337 107.668 134.878 108.027 135.346C108.385 135.812 108.844 136.193 109.369 136.46C111.586 137.402 113.999 137.888 116.333 138.56V138.562Z"
+                                    fill="#000000"></path>
+                                <path
+                                    d="M118.953 131.208C118.937 132.17 118.55 133.087 117.872 133.768C117.195 134.45 116.279 134.843 115.318 134.864C114.247 134.868 113.217 134.454 112.447 133.71C111.676 132.966 111.227 131.95 111.194 130.88C111.183 130.402 111.271 129.926 111.449 129.482C111.628 129.039 111.895 128.636 112.234 128.299C112.573 127.961 112.977 127.696 113.421 127.519C113.866 127.342 114.342 127.257 114.82 127.27C115.353 127.246 115.885 127.33 116.385 127.516C116.884 127.703 117.341 127.989 117.727 128.357C118.113 128.725 118.421 129.167 118.631 129.657C118.842 130.147 118.951 130.675 118.953 131.208Z"
+                                    fill="#000000"></path>
+                            </g>
+                            <defs>
+                                <clipPath id="clip0">
+                                    <rect width="128.642" height="151.614" fill="white"
+                                        transform="translate(0.562012 0.509521)"></rect>
+                                </clipPath>
+                            </defs>
+                        </g>
+                    </svg>
+                    Consulta Clínica
+                </h3>
+                <p>Avaliação médica completa e diagnóstico.</p>
+            </div>
+            <div class="card">
+                <h3>🧪 Check-up Preventivo</h3>
+                <p>Acompanhamento preventivo da saúde.</p>
+            </div>
+            <div class="card">
+                <h3>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="red"
+                        class="bi bi-heart-pulse-fill" viewBox="0 0 16 16">
+                        <path
+                            d="M1.475 9C2.702 10.84 4.779 12.871 8 15c3.221-2.129 5.298-4.16 6.525-6H12a.5.5 0 0 1-.464-.314l-1.457-3.642-1.598 5.593a.5.5 0 0 1-.945.049L5.889 6.568l-1.473 2.21A.5.5 0 0 1 4 9z" />
+                        <path
+                            d="M.88 8C-2.427 1.68 4.41-2 7.823 1.143q.09.083.176.171a3 3 0 0 1 .176-.17C11.59-2 18.426 1.68 15.12 8h-2.783l-1.874-4.686a.5.5 0 0 0-.945.049L7.921 8.956 6.464 5.314a.5.5 0 0 0-.88-.091L3.732 8z" />
+                    </svg>
+                    Controle de Doenças
+                </h3>
+                <p>Monitoramento de pressão, diabetes e condições crônicas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONVÊNIOS -->
+    <section class="convenios">
+        <div class="container">
+            <h2>Convênios</h2>
+            <p>
+                Atendimento particular e convênio:
+            </p>
+            <div class="convenio-box">
+                AmorSaúde
+            </div>
+        </div>
+        <div class="buttons">
+            <!-- <a href="https://wa.me/5514996306931" class="btn-primary" target="_blank"> -->
+            <a href="tel:554830582667" class="btn-primary" target="_blank" title="Ligar Agora!">
+                Agendar Consulta
+            </a>
+        </div>
+
+    </section>
+
+    <!-- AVALIAÇÕES (GOOGLE REVIEWS) -->
+    <section class="avaliacoes container">
+        <h2>Avaliações de Pacientes</h2>
+        <!-- <p class="reviews-sub">Veja avaliações reais deixadas por pacientes no Google.</p> -->
+        <div class="google-reviews">
+            <!-- Elfsight Google Reviews | Untitled Google Reviews -->
+            <script src="https://elfsightcdn.com/platform.js" async></script>
+            <div class="elfsight-app-3117d7ce-dcfc-4ad1-9b72-7a84ea6b9541" data-elfsight-app-lazy></div>
+            <!-- <iframe
+                src="https://www.google.com/maps?q=amorsaude+sao+jose+sc&output=embed"
+                loading="lazy">
+            </iframe> -->
+        </div>
+        <!-- <p class="reviews-link">
+            <a href="https://www.google.com/maps/place/AmorSa%C3%BAde+S%C3%A3o+Jos%C3%A9/@-27.5994087,-48.6078311,809m/data=!3m1!1e3!4m8!3m7!1s0x9527362e430fff91:0xc186d8868c807e15!8m2!3d-27.5994087!4d-48.6052562!9m1!1b1!16s%2Fg%2F11gg9fjcvd?entry=ttu&g_ep=EgoyMDI2MDMwMi4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank">
+                Veja avaliações reais deixadas por pacientes no Google.
+            </a>
+        </p> -->
+    </section>
+
+    <!-- AVALIAÇÕES -->
+    <!-- <section class="avaliacoes container">
+        <h2>Avaliações de Pacientes</h2>
+        <div class="cards">
+            <div class="card">
+                <p>
+                    "Excelente atendimento, médico muito atencioso e claro nas explicações."
+                </p>
+                <strong>Paciente</strong>
+            </div>
+            <div class="card">
+                <p>
+                    "Consulta muito tranquila e profissional. Recomendo."
+                </p>
+                <strong>Paciente</strong>
+            </div>
+            <div class="card">
+                <p>
+                    "Muito atencioso e cuidadoso com os pacientes."
+                </p>
+                <strong>Paciente</strong>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- MAPA -->
+    <section id="localizacao" class="localizacao">
+        <h2>Localização</h2>
+        <iframe
+            src="https://www.google.com/maps?q=Av.+Josué+di+Bernardi,+90+-+Campinas,+São+José+-+SC,+88101-200&output=embed"
+            loading="lazy">
+        </iframe>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <h3>Dr. Leonardo Franchin</h3>
+                <p>Médico em São José - SC</p>
+                <p>CRM 281362</p>
+            </div>
+            <div>
+                <h3>Endereço</h3>
+                <p>Av. Josué di Bernardi, 90</p>
+                <p>Campinas - São José - SC</p>
+            </div>
+            <div>
+                <h3>Contato</h3>
+                <!-- <p>(14) 99630-6931</p> -->
+                <p>(48) 3058-2667</p>
+                <p>Particular e convênio AmorSaúde</p>
+            </div>
+            <div>
+                <h3>Horários</h3>
+                <p>Segunda a Sexta - 07h30 às 18h</p>
+                <p>Sábado - 07h30 às 12h</p>
+            </div>
+            <div>
+                <h3>Redes Sociais</h3>
+                <div class="social-icons">
+                    <a href="https://facebook.com/leonardo.franchin.leo" target="_blank" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M22 12a10 10 0 10-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.8 3.7-3.8 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.5V12h2.8l-.4 2.9h-2.4v7A10 10 0 0022 12z" />
+                        </svg>
+                    </a>
+                    <a href="https://instagram.com/drleonardofranchin" target="_blank" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M7 2C4 2 2 4 2 7v10c0 3 2 5 5 5h10c3 0 5-2 5-5V7c0-3-2-5-5-5H7zm5 5a5 5 0 110 10 5 5 0 010-10z" />
+                        </svg>
+                    </a>
+                    <!-- <a href="https://x.com" target="_blank" aria-label="X">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M18 2h3l-7 8 8 12h-6l-5-8-7 8H1l8-9L1 2h6l4 7 7-7z" />
+                        </svg>
+                    </a> -->
+                </div>
+            </div>
+        </div>
+        <p class="copyright">© 2026 SOFTRIZ - Todos os direitos reservados</p>
+    </footer>
+
+    <!-- Botão voltar Topo Fixo -->
+    <button id="backToTop" aria-label="Voltar ao topo">
+
+        <svg width="50" height="50" viewBox="0 0 100 100">
+
+            <!-- círculo de fundo -->
+            <circle cx="50" cy="50" r="45" stroke="rgba(255,255,255,0.2)" stroke-width="6" fill="none" />
+
+            <!-- progresso -->
+            <circle id="progressCircle" cx="50" cy="50" r="45" stroke="white" stroke-width="6" fill="none"
+                stroke-linecap="round" stroke-dasharray="283" stroke-dashoffset="283" />
+
+        </svg>
+
+        <span class="arrow"><svg enable-background="new 0 0 24 24" height="48px" viewBox="0 0 24 24" width="48px"
+                fill="white">
+                <g>
+                    <rect fill="none" height="48" width="48" />
+                </g>
+                <g>
+                    <polygon points="5,12 6.41,13.41 12,7.83 17.59,13.41 19,12 12,5" />
+                </g>
+            </svg>
+        </span>
+
+    </button>
+
+
+    <!-- Botão WhatsApp Fixo -->
+    <!-- <a href="https://wa.me/5514996306931" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+            <path
+                d="M16 .4C7.2.4 0 7.6 0 16.4c0 2.9.8 5.7 2.2 8.1L0 32l7.7-2c2.3 1.3 4.9 2 7.6 2 8.8 0 16-7.2 16-16S24.8.4 16 .4zm0 29c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.6 1.2 1.2-4.5-.3-.5c-1.3-2.1-2-4.5-2-7 0-7.3 6-13.3 13.3-13.3S29.7 9.1 29.7 16.4 23.7 29.4 16 29.4zm7.3-9.9c-.4-.2-2.4-1.2-2.7-1.3-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.3 1.6-.2.2-.5.3-.9.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.3-2.1-2.7-.2-.4 0-.6.2-.8.2-.2.4-.5.6-.7.2-.2.3-.4.4-.6.1-.2.1-.5 0-.7-.1-.2-.9-2.1-1.2-2.8-.3-.7-.6-.6-.9-.6h-.8c-.3 0-.7.1-1 .5-.3.4-1.3 1.2-1.3 3 0 1.7 1.3 3.4 1.5 3.6.2.2 2.6 4 6.4 5.4 3.8 1.4 3.8.9 4.5.9.7 0 2.4-1 2.7-2 .3-1 .3-1.9.2-2.1-.1-.2-.4-.3-.8-.5z" />
+        </svg>
+    </a> -->
+
+</body>
+
+<script>
+    const backToTop = document.getElementById('backToTop');
+    const progressCircle = document.getElementById('progressCircle');
+
+    const circumference = 2 * Math.PI * 45;
+
+    progressCircle.style.strokeDasharray = circumference;
+    progressCircle.style.strokeDashoffset = circumference;
+
+    let flag = false;
+
+    window.addEventListener('scroll', () => {
+
+        if (!flag) {
+
+            requestAnimationFrame(() => {
+
+                const scrollTop = window.scrollY;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+
+                const progress = scrollTop / docHeight;
+
+                const offset = circumference - (progress * circumference);
+                progressCircle.style.strokeDashoffset = offset;
+
+                // mostrar botão
+                if (scrollTop > 200) {
+                    backToTop.classList.add('show');
+                } else {
+                    backToTop.classList.remove('show');
+                }
+
+                flag = false;
+
+            });
+
+            flag = true;
+        }
+    });
+
+    // clique suave
+    backToTop.addEventListener('click', () => {
+
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+
+    });
+
+</script>
+
+</html>
